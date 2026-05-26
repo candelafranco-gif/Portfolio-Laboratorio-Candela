@@ -1,0 +1,161 @@
+/* Estilos globales para la etiqueta body */
+body {
+    background-color: #fcfaf7; 
+    color: #5d4037;            
+    font-family: 'Montserrat', sans-serif; 
+    line-height: 1.7;          
+    margin: 0;
+    padding: 0;
+}
+
+/* Estilos para la etiqueta de título principal h1 */
+h1 {
+    font-family: 'Cormorant Garamond', serif; 
+    font-size: 3.5rem;
+    font-weight: 400;
+    text-align: center;
+    color: #5d4037;
+    margin-top: 40px;
+    margin-bottom: 10px;
+}
+
+/* Estilos para la etiqueta de subtítulo h2 */
+h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2.2rem;
+    font-weight: 400;
+    text-align: center;
+    color: #d2b48c; 
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+
+/* Estilos para la etiqueta de párrafo p */
+p {
+    font-size: 1.05rem;
+    font-weight: 300;
+    max-width: 680px;      
+    margin: 0 auto 25px auto; 
+    color: #8d7d77;        
+    text-align: justify;   
+}
+
+/* Estilos para todas las etiquetas de enlace a */
+a {
+    color: #5d4037;
+    text-decoration: none; 
+    font-weight: 600;
+    transition: color 0.3s ease; 
+}
+
+/* Efecto Hover para los enlaces */
+a:hover {
+    color: #d2b48c; 
+}
+
+/* Estilos para la etiqueta de imagen img */
+img {
+    display: block;
+    max-width: 100%;       
+    height: auto;
+    margin: 20px auto;     
+    border-radius: 4px;    
+}
+
+/* Estructuras complementarias de navegación */
+header {
+    padding: 30px 10%;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #d2b48c;
+    padding-bottom: 15px;
+}
+
+.logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.8rem;
+}
+.logo span {
+    color: #d2b48c;
+    font-weight: bold;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+}
+
+.hero {
+    text-align: center;
+    padding: 40px 10%;
+}
+
+.hero h1 span {
+    color: #d2b48c;
+    font-style: italic;
+}
+
+.about {
+    padding: 20px 10%;
+}
+
+.gallery-vertical {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 30px;
+}
+
+.item-vertical {
+    width: 100%;
+    max-width: 700px;
+}
+
+.caption {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 0.95rem;
+    text-align: center;
+    margin-top: -10px;
+}
+
+footer {
+    text-align: center;
+    padding: 50px 10%;
+    background-color: #f5f2ee; 
+    margin-top: 60px;
+}
+
+.email-link {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2rem;
+    color: #d2b48c;
+    display: inline-block;
+    margin: 10px 0;
+}
+
+.licencia {
+    font-size: 0.85rem;
+    margin: 20px 0;
+}
+
+.copyright {
+    font-size: 0.7rem;
+    opacity: 0.6;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
